@@ -1,2 +1,1 @@
-Gustavo é um bostão.
-
+First day...
